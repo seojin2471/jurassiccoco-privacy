@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JurassicCoco 개인정보처리방침</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.7;
+    color: #222;
+  }
+  h1 { font-size: 1.6em; border-bottom: 2px solid #333; padding-bottom: 10px; }
+  h2 { font-size: 1.2em; margin-top: 2em; color: #111; }
+  table { width: 100%; border-collapse: collapse; margin: 1em 0; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f5f5f5; }
+  .notice { background: #fff8e1; border: 1px solid #ffe082; padding: 12px 16px; border-radius: 6px; font-size: 0.95em; }
+  .effective-date { color: #666; font-size: 0.9em; }
+  code { background: #f0f0f0; padding: 2px 5px; border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<h1>JurassicCoco 개인정보처리방침</h1>
+<p class="effective-date">시행일자: [YYYY년 MM월 DD일] (이 페이지를 공개 전 수정해주세요)</p>
+
+<p>
+[개발자명/법인명] (이하 "회사")은 "JurassicCoco"(이하 "게임") 서비스 제공과 관련하여
+이용자의 개인정보를 중요시하며, 「개인정보 보호법」 등 관련 법령을 준수합니다.
+본 개인정보처리방침은 회사가 어떤 개인정보를 수집하고, 어떻게 이용·보관·제공하는지 안내합니다.
+</p>
+
+<h2>1. 수집하는 개인정보 항목</h2>
+<table>
+<tr><th>구분</th><th>수집 항목</th><th>수집 방법</th></tr>
+<tr>
+  <td>Google 로그인 (Firebase Authentication)</td>
+  <td>Google 계정 식별자(UID), 이메일 주소, 프로필 이름, 프로필 사진(선택)</td>
+  <td>게임 내 "Google로 로그인" 버튼 클릭 시 Google Sign-In을 통해 수집</td>
+</tr>
+<tr>
+  <td>클라우드 세이브 (Firebase Firestore)</td>
+  <td>게임 진행 데이터(보유 장비/재화/스테이지 클리어 기록 등), 데이터 갱신 시각</td>
+  <td>로그인한 계정의 UID에 연결되어 서버에 자동 저장·동기화</td>
+</tr>
+<tr>
+  <td>이용 분석 (Firebase Analytics)</td>
+  <td>기기 식별자, 앱 사용 패턴(플레이 시간, 이벤트 로그), 기기/OS 정보, 대략적 위치(국가/지역 단위)</td>
+  <td>게임 실행 및 이용 중 자동 수집</td>
+</tr>
+<tr>
+  <td>광고 (Google AdMob) <span style="color:#888">— 도입 예정</span></td>
+  <td>광고 식별자(ADID/IDFA), 광고 상호작용 데이터(노출/클릭)</td>
+  <td>광고 노출 및 클릭 시 AdMob SDK를 통해 자동 수집</td>
+</tr>
+<tr>
+  <td>로컬 저장 데이터</td>
+  <td>비로그인 상태의 게임 진행 데이터(기기 로컬 저장, 서버 미전송)</td>
+  <td>게임 플레이 중 기기 내 자동 저장</td>
+</tr>
+</table>
+
+<h2>2. 개인정보 수집 및 이용 목적</h2>
+<ul>
+  <li>Google 계정 로그인 및 본인 확인</li>
+  <li>여러 기기 간 게임 진행 데이터 동기화(클라우드 세이브) 및 데이터 복구</li>
+  <li>서비스 이용 통계 분석 및 게임 밸런스·콘텐츠 개선</li>
+  <li>맞춤형 광고 제공 및 광고 효과 측정 (AdMob)</li>
+  <li>부정 이용(치팅, 어뷰징) 방지</li>
+</ul>
+
+<h2>3. 개인정보의 보유 및 이용 기간</h2>
+<p>
+회원 탈퇴(계정 연동 해제) 또는 수집·이용 목적 달성 시까지 보유하며, 목적 달성 후에는 지체 없이 파기합니다.
+단, 관련 법령에 따라 보존이 필요한 경우 해당 기간 동안 별도 보관합니다.
+</p>
+
+<h2>4. 개인정보의 제3자 제공 및 처리 위탁</h2>
+<p>회사는 아래 서비스를 이용하며, 각 서비스 제공자는 자체 개인정보처리방침에 따라 데이터를 처리합니다.</p>
+<table>
+<tr><th>제공받는 자</th><th>제공 목적</th><th>제공 항목</th><th>처리방침</th></tr>
+<tr>
+  <td>Google Firebase (Google LLC)</td>
+  <td>로그인 인증, 클라우드 세이브, 이용 분석</td>
+  <td>계정 UID, 이메일, 게임 진행 데이터, 기기 사용 로그</td>
+  <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td>
+</tr>
+<tr>
+  <td>Google AdMob</td>
+  <td>광고 게재 및 효과 측정</td>
+  <td>광고 식별자, 광고 상호작용 데이터</td>
+  <td><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">support.google.com/admob</a></td>
+</tr>
+</table>
+
+<h2>5. 이용자의 권리와 행사 방법</h2>
+<ul>
+  <li>이용자는 언제든지 자신의 개인정보 열람, 수정, 삭제, 처리 정지를 요청할 수 있습니다.</li>
+  <li>게임 내 설정 메뉴의 "계정 연동 해제/탈퇴" 또는 아래 문의처를 통해 요청할 수 있습니다.</li>
+  <li>탈퇴 시 클라우드에 저장된 게임 진행 데이터는 삭제되며 복구할 수 없습니다.</li>
+</ul>
+
+<h2>6. 아동의 개인정보 보호</h2>
+<div class="notice">
+  ⚠️ 작성 전 확인 필요: 이 게임의 주 이용 연령대가 만 14세(또는 만 13세, 국가별 기준 다름) 미만을 포함하는지 확인하세요.
+  아동 대상/아동이 상당수 이용하는 게임이라면 COPPA(미국), 개인정보보호법상 아동 조항 등에 따라
+  법정대리인 동의 절차, 맞춤형 광고 제한(AdMob의 아동 대상 설정 포함) 등 추가 조치가 필요합니다.
+</div>
+<p>
+회사는 만 14세 미만 아동의 개인정보를 원칙적으로 수집하지 않으며,
+만 14세 미만으로 확인되는 경우 법정대리인의 동의를 받습니다. [실제 운영 방침에 맞게 수정]
+</p>
+
+<h2>7. 개인정보의 안전성 확보 조치</h2>
+<p>
+회사는 개인정보의 분실, 도난, 유출, 변조를 방지하기 위해 Firebase의 보안 인프라(전송 구간 암호화 등)를 활용하며,
+서비스 접근 권한을 최소한으로 제한합니다.
+</p>
+
+<h2>8. 개인정보처리방침의 변경</h2>
+<p>
+본 방침은 법령, 정책 또는 서비스 변경에 따라 수정될 수 있으며, 변경 시 본 페이지를 통해 공지합니다.
+</p>
+
+<h2>9. 문의처</h2>
+<p>
+개인정보 관련 문의, 열람·삭제 요청은 아래로 연락해 주세요.<br>
+이메일: <a href="mailto:[연락처 이메일을 입력하세요]">[연락처 이메일을 입력하세요]</a>
+</p>
+
+</body>
+</html>
